@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+}
+.container{
+    
+}
+.img-album{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+.img-frem{
+    width: 200px;
+    height: 180px;
+    border: 5px solid orange;
+    border-radius: 5px;
+    margin: 10px;
+    overflow: hidden;
+}
+.img-con{
+    width: 200px;
+    height: 180px;
+}
+img{
+    width: 200px;
+    height: 180px;
+    transform: scale(1);
+    transition: transform 8s;
+}
+.text-con{
+    margin-top: 15px;
+    width: 200px;
+    height: 180px;
+    position: absolute;
+    top: 0;
+    color: black;
+    display: none;
+}
+.img-frem:hover .text-con{
+    display: block;
+    background-color: rgba(255, 228, 196, 0.363);
+}
+.img-frem:hover img{
+    transform: scale(2);
+    transition: transform 8s;
+}
